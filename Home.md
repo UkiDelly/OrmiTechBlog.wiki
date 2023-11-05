@@ -3,7 +3,7 @@
 ## 목차
 
 1. [프로젝트 목표](#프로젝트-목표)
-2. 개발 일정
+2. 요구사항 정리
 3. WBS
 4. ERD
 5. 데이터 플로우
@@ -18,11 +18,24 @@
 
 이번 프로젝트는 템플릿도 같이 개발해야하기 때문에, UI의 인터렉션에 많은 시간을 할애하게 될껄 알기에 복잡도를 낮추고 요구기능을 모두 구현하는것이 프로젝트의 목표
 
+### 요구사항 정리
+
+![요구사항](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/8c606d0a-16dc-41a9-9834-56a2896a693f)
+
+
 ### WBS
 
-https://daehyeonsong.notion.site/d023754d574f470a8808a596a0574cd8?v=e6251746092841799a69f14b26aebba6&pvs=4
+<img width="1512" alt="WBS" src="https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/feac60a6-4bbe-40d8-90cd-a73eaa675b25">
+
+- UI 및 인터렉션 작업이 길어질거라 판단해서 UI 구현에 많은 시간을 투자
+- 댓글/대댓글 작업
+
+> Notion url: https://daehyeonsong.notion.site/d023754d574f470a8808a596a0574cd8?v=e6251746092841799a69f14b26aebba6&pvs=4
 
 ### ERD
+
+![TechBlog](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/baef0bd4-fc26-498a-bc89-1c4b71314dc8)
+
 
 ### 데이터 플로우
 
