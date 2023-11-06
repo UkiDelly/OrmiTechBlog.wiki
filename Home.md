@@ -20,8 +20,9 @@
 
 ![요구사항](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/8c606d0a-16dc-41a9-9834-56a2896a693f)
 
-### WBS
+- 화면 구성은 404 페이지까지 3개
 
+### WBS
 
 ![wbs](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/4e9a3789-d9db-4be7-99eb-2f413f502254)
 
@@ -50,11 +51,6 @@
 **중간 기획**
 
 ![Server Architecture](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/36d19290-1c4a-4163-8610-979ac4305e53)
-
-
-**최종 기획**
-
-> 포기
 
 ## 폴더 구조
 
@@ -90,12 +86,13 @@
 - `Blog`와 `Comment`을 분리하여 Blog의 `views.py`에 코드가 몰려 가독성이 떨어지는 것을 방지
 - `config.env`에 AWS, DB 정보 등 민감한 정보를 따로 관리
 
-### [[API 명세서|API 명세서]]
+### API 명세서
 
-API 명세서 : [[API 명세서]]
-
+API 명세서 : [[API 명세서|API 명세서]]
 
 ### 페이지
+
+페이지 : [[페이지|페이지]]
 
 ### 배포 URL
 
