@@ -36,10 +36,16 @@
 
 ![TechBlog](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/baef0bd4-fc26-498a-bc89-1c4b71314dc8)
 
-
-### 데이터 플로우
+- 기획 초반에 댓글/대댓글을 모두 하나의 테이블에서 관리하도록 설계
+- 복잡도로 인해 시간을 많이 걸릴것으로 판단하여, 두 테이블로 나눠 관리
 
 ### 아키텍쳐
+
+**초반 설계**
+!['Django Mini Project Architecture](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/e4f5c880-5a0a-4420-8447-65153cf91a71)
+
+
+
 
 ## 폴더 구조
 
@@ -83,3 +89,6 @@
 > 배포 URL : http://ec2-3-36-31-98.ap-northeast-2.compute.amazonaws.com:8080/
 
 ### 문제점
+
+1. 댓글 / 대댓글
+
