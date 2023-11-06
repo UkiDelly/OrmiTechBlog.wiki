@@ -8,7 +8,7 @@
 4. [ERD](#erd)
 5. [아키텍쳐](#아키텍쳐)
 6. [폴더 구조](#폴더-구조)
-7. [[API 명세서|API 명세서]]
+7. [API 명세서](#API-명세서)
 8. [배포 URL](#배포-url)
 9. [이슈 및 해결](#이슈-및-해결)
 
@@ -21,6 +21,9 @@
 ![요구사항](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/8c606d0a-16dc-41a9-9834-56a2896a693f)
 
 ### WBS
+
+
+![wbs](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/4e9a3789-d9db-4be7-99eb-2f413f502254)
 
 - Task 목록
 
@@ -45,6 +48,9 @@
 !['Django Mini Project Architecture](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/e4f5c880-5a0a-4420-8447-65153cf91a71)
 
 **중간 기획**
+
+![Server Architecture](https://github.com/UkiDelly/OrmiTechBlog/assets/60603701/36d19290-1c4a-4163-8610-979ac4305e53)
+
 
 **최종 기획**
 
@@ -85,6 +91,11 @@
 - `config.env`에 AWS, DB 정보 등 민감한 정보를 따로 관리
 
 ### [[API 명세서|API 명세서]]
+
+API 명세서 : [[API 명세서]]
+
+
+### 페이지
 
 ### 배포 URL
 
